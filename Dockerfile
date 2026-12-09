@@ -14,7 +14,7 @@ RUN npm run build
 # =============================================================================
 # Stage 2 — Production image (PHP-FPM + Nginx via Supervisord)
 # =============================================================================
-FROM php:8.2-fpm-alpine AS app
+FROM php:8.4-fpm-alpine AS app
 
 # System packages: nginx, supervisor, and PHP extension dependencies
 RUN apk add --no-cache \
